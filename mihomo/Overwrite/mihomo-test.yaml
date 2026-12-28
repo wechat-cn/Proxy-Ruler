@@ -141,6 +141,12 @@ proxy-groups:
       - 🇺🇸US-Landing
       - 🇬🇧UK-Landing
       - DIRECT
+  - name: Tailscale
+    icon: https://tailscale.com/favicon.png
+    type: select
+    proxies:
+      - Tailscale
+      - DIRECT
   - name: Telegram
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Telegram.png
     type: select
@@ -334,6 +340,11 @@ proxy-groups:
       - 🇺🇸US-Landing
       - 🇬🇧UK-Landing
       - Available
+  - name: Tailscale
+    icon: https://tailscale.com/favicon.png
+    include-all: true
+    filter: (?i)Tailscale
+    type: select
   - name: 🇭🇰HongKong
     icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/refs/heads/main/icon/01Country/Hongkong(3).png
     include-all: true
@@ -399,6 +410,20 @@ rule-providers:
   LocalAreaNetwork:
     url: https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/LocalAreaNetwork.list
     path: ./ruleset/LocalAreaNetwork.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  CustomDirect:
+    url: https://raw.githubusercontent.com/wechat-cn/Proxy-Ruler/refs/heads/main/mihomo/Own/Ruleset/CustomDirect.list
+    path: ./ruleset/CustomDirect.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  Tailscale:
+    url: https://sub.proxycn.top/share/file/steering-daydream-soak-saddle?token=sfPTW1NaR6AWfrOcgfFIx
+    path: ./ruleset/tailscale.list
     behavior: classical
     interval: 86400
     format: text
@@ -550,13 +575,6 @@ rule-providers:
     interval: 86400
     format: text
     type: http
-  CustomDirect:
-    url: https://raw.githubusercontent.com/wechat-cn/Proxy-Ruler/refs/heads/main/mihomo/Own/Ruleset/CustomDirect.list
-    path: ./ruleset/CustomDirect.list
-    behavior: classical
-    interval: 86400
-    format: text
-    type: http
   Windows-Game:
     url: https://raw.githubusercontent.com/wechat-cn/Proxy-Ruler/refs/heads/main/mihomo/Own/Ruleset/Windows-Game.list
     path: ./ruleset/Windows-Game.list
@@ -567,9 +585,10 @@ rule-providers:
 
 rules:
   - "RULE-SET,LocalAreaNetwork,Global-Direct"
+  - "RULE-SET,CustomDirect,Global-Direct" 
+  - "RULE-SET,Tailscale,Tailscale"
   - "RULE-SET,Windows-Game,Global-Direct"
   - "RULE-SET,UnBan,Global-Direct"
-  - "RULE-SET,CustomDirect,Global-Direct"
   - "RULE-SET,BanAD,BlockAD"
   - "RULE-SET,BanProgramAD,应用净化"
   - "RULE-SET,YouTube,Youtube"
