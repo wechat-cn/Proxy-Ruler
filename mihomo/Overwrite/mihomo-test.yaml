@@ -145,7 +145,7 @@ proxy-groups:
     icon: https://tailscale.com/favicon.png
     type: select
     proxies:
-      - Tailscale
+      - Tailscale-mihomo
       - DIRECT
   - name: Telegram
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Telegram.png
@@ -340,7 +340,7 @@ proxy-groups:
       - 🇺🇸US-Landing
       - 🇬🇧UK-Landing
       - Available
-  - name: Tailscale
+  - name: Tailscale-mihomo
     icon: https://tailscale.com/favicon.png
     include-all: true
     filter: (?i)Tailscale
