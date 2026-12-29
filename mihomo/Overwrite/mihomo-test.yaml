@@ -141,12 +141,12 @@ proxy-groups:
       - 🇺🇸US-Landing
       - 🇬🇧UK-Landing
       - DIRECT
-  - name: Tailscale
-    icon: https://tailscale.com/favicon.png
-    type: select
-    proxies:
-      - Tailscale-mihomo
-      - DIRECT
+  #- name: Tailscale
+  #  icon: https://tailscale.com/favicon.png
+  #  type: select
+  #  proxies:
+  #    - Tailscale-mihomo
+   #   - DIRECT
   - name: Telegram
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Telegram.png
     type: select
@@ -340,7 +340,7 @@ proxy-groups:
       - 🇺🇸US-Landing
       - 🇬🇧UK-Landing
       - Available
-  - name: Tailscale-mihomo
+  - name: Tailscale
     icon: https://tailscale.com/favicon.png
     include-all: true
     filter: (?i)Tailscale
