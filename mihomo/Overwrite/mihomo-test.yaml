@@ -343,7 +343,7 @@ proxy-groups:
   - name: Tailscale
     icon: https://tailscale.com/favicon.png
     include-all: true
-    filter: (?i)Tailscale
+    filter: (?i)Tailscale|tailscale
     type: select
   - name: 🇭🇰HongKong
     icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/refs/heads/main/icon/01Country/Hongkong(3).png
