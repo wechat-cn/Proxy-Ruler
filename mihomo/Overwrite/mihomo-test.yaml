@@ -422,7 +422,7 @@ rule-providers:
     format: text
     type: http
   CustomDirect:
-    url: https://raw.githubusercontent.com/wechat-cn/Proxy-Ruler/refs/heads/main/mihomo/Own/Ruleset/CustomDirect.list
+    url: https://sub.proxycn.top/share/file/Quaking-Gloomily0-Repossess-Overeager?token=bvzgSKk4Z0x1NzonLOMSH
     path: ./ruleset/CustomDirect.list
     behavior: classical
     interval: 86400
